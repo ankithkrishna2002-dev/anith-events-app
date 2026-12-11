@@ -26,24 +26,29 @@
   ],
   "screenshots": [
     {
-      "src": "screenshots/home.png",
-      "type": "image/png",
-      "label": "ANITH EVENTS Home Page"
+      "src": "Screenshot_20261211_154935.jpg",
+      "type": "image/jpeg",
+      "label": "Home Page"
     },
     {
-      "src": "screenshots/services.png",
-      "type": "image/png",
-      "label": "Our Services"
+      "src": "Screenshot_20261211_154939.jpg",
+      "type": "image/jpeg",
+      "label": "Services"
     },
     {
-      "src": "screenshots/gallery.png",
-      "type": "image/png",
-      "label": "Event Gallery"
+      "src": "Screenshot_20261211_154944.jpg",
+      "type": "image/jpeg",
+      "label": "Gallery"
     },
     {
-      "src": "screenshots/contact.png",
-      "type": "image/png",
-      "label": "Contact ANITH EVENTS"
+      "src": "Screenshot_20261211_154949.jpg",
+      "type": "image/jpeg",
+      "label": "Contact"
+    },
+    {
+      "src": "Screenshot_20261211_154954.jpg",
+      "type": "image/jpeg",
+      "label": "More Screens"
     }
   ]
 }
