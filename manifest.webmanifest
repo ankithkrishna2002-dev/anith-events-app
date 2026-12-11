@@ -8,8 +8,8 @@
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#FFFFFF",
-  "theme_color": "#14213D",
+  "background_color": "#0b0b0b",
+  "theme_color": "#0b0b0b",
   "icons": [
     {
       "src": "192.png",
@@ -22,6 +22,28 @@
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "screenshots/home.png",
+      "type": "image/png",
+      "label": "ANITH EVENTS Home Page"
+    },
+    {
+      "src": "screenshots/services.png",
+      "type": "image/png",
+      "label": "Our Services"
+    },
+    {
+      "src": "screenshots/gallery.png",
+      "type": "image/png",
+      "label": "Event Gallery"
+    },
+    {
+      "src": "screenshots/contact.png",
+      "type": "image/png",
+      "label": "Contact ANITH EVENTS"
     }
   ]
 }
